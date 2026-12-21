@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <title>Forest Frenzy</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="hud">
+    <div class="brand">FOREST FRENZY</div>
+    <div id="status">Mode: Casual · Explore the forest</div>
+    <div class="controls">Desktop: WASD move · Mouse look · Click to lock mouse</div>
+  </div>
+  <div id="menu">
+    <h1>FOREST FRENZY</h1>
+    <p>Pick a mode, or create a room and share its code.</p>
+    <button data-mode="casual">Casual</button>
+    <button data-mode="horror">Horror</button>
+    <button data-mode="monster">Become the Monster</button>
+    <hr>
+    <button id="create-room">Create multiplayer room</button>
+    <div class="join-row">
+      <input id="room-code" maxlength="32" placeholder="Enter room code" autocomplete="off">
+      <button id="join-room">Join</button>
+    </div>
+    <p id="network-status">Not connected to multiplayer server</p>
+    <p class="small-note">Online rooms need the deployed server. Share the 6-character code with friends.</p>
+    <p id="notice">Find the glowing blue safe zone in the forest.</p>
+    <button id="enter-vr">Enter VR</button>
+  </div>
+  <div id="crosshair">+</div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
