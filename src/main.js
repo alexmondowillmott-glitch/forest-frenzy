@@ -155,8 +155,6 @@ renderer.setAnimationLoop(()=>{
  const now=performance.now(),dt=Math.min((now-lastTime)/1000,.04);lastTime=now;
  if(renderer.xr.isPresenting){
   applyArmLocomotion(dt);
-  const xrCam=renderer.xr.getCamera(camera);xrCam.getWorldPosition(camera.position);
-  camera.position.copy(xrCam.position);
   player.yaw=0;
   controllers.forEach((c,i)=>{c.getWorldPosition(handWorld[i]);handMeshes[i].position.copy(handWorld[i]);});
   body.visible=false;head.visible=false;
